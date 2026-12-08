@@ -579,3 +579,269 @@ db.employees.deleteMany({department:'HR'})
 }
 
 
+use IndexDemoDB
+switched to db IndexDemoDB
+db.createCollection("employees")
+{ ok: 1 }
+for (let i = 1; i <= 100000; i += 1000) {
+
+    let employees = [];
+D
+    for (let j = i; j < i + 1000; j++) {
+
+        employees.push({
+            employeeId: j,
+            name: "Employee" + j,
+            email: "employee" + j + "@example.com",
+            department: ["IT", "HR", "Finance", "Sales"][j % 4],
+            salary: 30000 + (j % 70000),
+            city: ["Hyderabad", "Mumbai", "Delhi"][j % 3]
+        });
+    }
+
+    db.employees.insertMany(employees);
+}
+ReferenceError: D is not defined
+for (let i = 1; i <= 100000; i += 1000) {
+
+    let employees = [];
+
+    for (let j = i; j < i + 1000; j++) {
+
+        employees.push({
+            employeeId: j,
+            name: "Employee" + j,
+            email: "employee" + j + "@example.com",
+            department: ["IT", "HR", "Finance", "Sales"][j % 4],
+            salary: 30000 + (j % 70000),
+            city: ["Hyderabad", "Mumbai", "Delhi"][j % 3]
+        });
+    }
+
+    db.employees.insertMany(employees);
+}
+{
+    '942': ObjectId('6b17f012c8ee26778ead7959'),
+    '943': ObjectId('6b17f012c8ee26778ead795a'),
+    '944': ObjectId('6b17f012c8ee26778ead795b'),
+    '945': ObjectId('6b17f012c8ee26778ead795c'),
+    '946': ObjectId('6b17f012c8ee26778ead795d'),
+    '947': ObjectId('6b17f012c8ee26778ead795e'),
+    '948': ObjectId('6b17f012c8ee26778ead795f'),
+    '949': ObjectId('6b17f012c8ee26778ead7960'),
+    '950': ObjectId('6b17f012c8ee26778ead7961'),
+    '951': ObjectId('6b17f012c8ee26778ead7962'),
+    '952': ObjectId('6b17f012c8ee26778ead7963'),
+    '953': ObjectId('6b17f012c8ee26778ead7964'),
+    '954': ObjectId('6b17f012c8ee26778ead7965'),
+    '955': ObjectId('6b17f012c8ee26778ead7966'),
+    '956': ObjectId('6b17f012c8ee26778ead7967'),
+    '957': ObjectId('6b17f012c8ee26778ead7968'),
+    '958': ObjectId('6b17f012c8ee26778ead7969'),
+    '959': ObjectId('6b17f012c8ee26778ead796a'),
+    '960': ObjectId('6b17f012c8ee26778ead796b'),
+    '961': ObjectId('6b17f012c8ee26778ead796c'),
+    '962': ObjectId('6b17f012c8ee26778ead796d'),
+    '963': ObjectId('6b17f012c8ee26778ead796e'),
+    '964': ObjectId('6b17f012c8ee26778ead796f'),
+    '965': ObjectId('6b17f012c8ee26778ead7970'),
+    '966': ObjectId('6b17f012c8ee26778ead7971'),
+    '967': ObjectId('6b17f012c8ee26778ead7972'),
+    '968': ObjectId('6b17f012c8ee26778ead7973'),
+    '969': ObjectId('6b17f012c8ee26778ead7974'),
+    '970': ObjectId('6b17f012c8ee26778ead7975'),
+    '971': ObjectId('6b17f012c8ee26778ead7976'),
+    '972': ObjectId('6b17f012c8ee26778ead7977'),
+    '973': ObjectId('6b17f012c8ee26778ead7978'),
+    '974': ObjectId('6b17f012c8ee26778ead7979'),
+    '975': ObjectId('6b17f012c8ee26778ead797a'),
+    '976': ObjectId('6b17f012c8ee26778ead797b'),
+    '977': ObjectId('6b17f012c8ee26778ead797c'),
+    '978': ObjectId('6b17f012c8ee26778ead797d'),
+    '979': ObjectId('6b17f012c8ee26778ead797e'),
+    '980': ObjectId('6b17f012c8ee26778ead797f'),
+    '981': ObjectId('6b17f012c8ee26778ead7980'),
+    '982': ObjectId('6b17f012c8ee26778ead7981'),
+    '983': ObjectId('6b17f012c8ee26778ead7982'),
+    '984': ObjectId('6b17f012c8ee26778ead7983'),
+    '985': ObjectId('6b17f012c8ee26778ead7984'),
+    '986': ObjectId('6b17f012c8ee26778ead7985'),
+    '987': ObjectId('6b17f012c8ee26778ead7986'),
+    '988': ObjectId('6b17f012c8ee26778ead7987'),
+    '989': ObjectId('6b17f012c8ee26778ead7988'),
+    '990': ObjectId('6b17f012c8ee26778ead7989'),
+    '991': ObjectId('6b17f012c8ee26778ead798a'),
+    '992': ObjectId('6b17f012c8ee26778ead798b'),
+    '993': ObjectId('6b17f012c8ee26778ead798c'),
+    '994': ObjectId('6b17f012c8ee26778ead798d'),
+    '995': ObjectId('6b17f012c8ee26778ead798e'),
+    '996': ObjectId('6b17f012c8ee26778ead798f'),
+    '997': ObjectId('6b17f012c8ee26778ead7990'),
+    '998': ObjectId('6b17f012c8ee26778ead7991'),
+    '999': ObjectId('6b17f012c8ee26778ead7992')
+  }
+}
+db.employees.getIndexes()
+[ { v: 2, key: { _id: 1 }, name: '_id_' } ]
+db.employees.find({email : "employee75000@gmail.com"})
+db.employees.find({email : "employee75000@example.com"})
+{
+  _id: ObjectId('6b17f00dc8ee26778ead17ea'),
+  employeeId: 75000,
+  name: 'Employee75000',
+  email: 'employee75000@example.com',
+  department: 'IT',
+  salary: 35000,
+  city: 'Hyderabad'
+}
+db.employees.find({email : "employee75000@example.com"}).explain()
+{
+  explainVersion: '1',
+  queryPlanner: {
+    namespace: 'IndexDemoDB.employees',
+    parsedQuery: {
+      email: {
+        '$eq': 'employee75000@example.com'
+      }
+    },
+    indexFilterSet: false,
+    queryHash: 'ED28E3D2',
+    planCacheShapeHash: 'ED28E3D2',
+    planCacheKey: '30FCCA9A',
+    optimizationTimeMillis: 0,
+    maxIndexedOrSolutionsReached: false,
+    maxIndexedAndSolutionsReached: false,
+    maxScansToExplodeReached: false,
+    prunedSimilarIndexes: false,
+    winningPlan: {
+      isCached: false,
+      stage: 'COLLSCAN',
+      filter: {
+        email: {
+          '$eq': 'employee75000@example.com'
+        }
+      },
+      direction: 'forward'
+    },
+    rejectedPlans: []
+  },
+  queryShapeHash: 'A6C6D7C5E031C0EAE60F111DB3ECBBEF015C3426CE1CD3EFBF7C3A5B10280D93',
+  command: {
+    find: 'employees',
+    filter: {
+      email: 'employee75000@example.com'
+    },
+    '$db': 'IndexDemoDB'
+  },
+  serverInfo: {
+    host: 'cluster0-shard-00-02.yfyil.mongodb.net',
+    port: 27017,
+    version: '8.0.40-patch-1d3ae863dea',
+    gitVersion: '1d3ae863dea46d2cad292b19394d18adfdd4c7cd'
+  },
+  serverParameters: {
+    internalQueryFacetBufferSizeBytes: 104857600,
+    internalQueryFacetMaxOutputDocSizeBytes: 104857600,
+    internalLookupStageIntermediateDocumentMaxSizeBytes: 16793600,
+    internalDocumentSourceGroupMaxMemoryBytes: 104857600,
+    internalQueryMaxBlockingSortMemoryUsageBytes: 33554432,
+    internalQueryProhibitBlockingMergeOnMongoS: 0,
+    internalQueryMaxAddToSetBytes: 104857600,
+    internalDocumentSourceSetWindowFieldsMaxMemoryBytes: 104857600,
+    internalQueryFrameworkControl: 'trySbeRestricted',
+    internalQueryPlannerIgnoreIndexWithCollationForRegex: 1
+  },
+  ok: 1,
+  '$clusterTime': {
+    clusterTime: Timestamp({ t: 1796731274, i: 18 }),
+    signature: {
+      hash: Binary.createFromBase64('3UKXH4vnhhSWTLXhWsHxvPCDY6c=', 0),
+      keyId: Long('7677696887087955970')
+    }
+  },
+  operationTime: Timestamp({ t: 1796731274, i: 18 })
+}
+db.employees.createIndex({email : 1})
+email_1
+db.employees.find({email : "employee75000@example.com"})
+{
+  _id: ObjectId('6b17f00dc8ee26778ead17ea'),
+  employeeId: 75000,
+  name: 'Employee75000',
+  email: 'employee75000@example.com',
+  department: 'IT',
+  salary: 35000,
+  city: 'Hyderabad'
+}
+db.employees.find({email : "employee75000@example.com"})
+{
+  _id: ObjectId('6b17f00dc8ee26778ead17ea'),
+  employeeId: 75000,
+  name: 'Employee75000',
+  email: 'employee75000@example.com',
+  department: 'IT',
+  salary: 35000,
+  city: 'Hyderabad'
+}
+db.employees.find({email : "employee75000@example.com"}).explain()
+          email: []
+        },
+        isUnique: false,
+        isSparse: false,
+        isPartial: false,
+        indexVersion: 2,
+        direction: 'forward',
+        indexBounds: {
+          email: [
+            '["employee75000@example.com", "employee75000@example.com"]'
+          ]
+        }
+      }
+    },
+    rejectedPlans: []
+  },
+  queryShapeHash: 'A6C6D7C5E031C0EAE60F111DB3ECBBEF015C3426CE1CD3EFBF7C3A5B10280D93',
+  command: {
+    find: 'employees',
+    filter: {
+      email: 'employee75000@example.com'
+    },
+    '$db': 'IndexDemoDB'
+  },
+  serverInfo: {
+    host: 'cluster0-shard-00-02.yfyil.mongodb.net',
+    port: 27017,
+    version: '8.0.40-patch-1d3ae863dea',
+    gitVersion: '1d3ae863dea46d2cad292b19394d18adfdd4c7cd'
+  },
+  serverParameters: {
+    internalQueryFacetBufferSizeBytes: 104857600,
+    internalQueryFacetMaxOutputDocSizeBytes: 104857600,
+    internalLookupStageIntermediateDocumentMaxSizeBytes: 16793600,
+    internalDocumentSourceGroupMaxMemoryBytes: 104857600,
+    internalQueryMaxBlockingSortMemoryUsageBytes: 33554432,
+    internalQueryProhibitBlockingMergeOnMongoS: 0,
+    internalQueryMaxAddToSetBytes: 104857600,
+    internalDocumentSourceSetWindowFieldsMaxMemoryBytes: 104857600,
+    internalQueryFrameworkControl: 'trySbeRestricted',
+    internalQueryPlannerIgnoreIndexWithCollationForRegex: 1
+  },
+  ok: 1,
+  '$clusterTime': {
+    clusterTime: Timestamp({ t: 1796731405, i: 12 }),
+    signature: {
+      hash: Binary.createFromBase64('g3Ryu/I/ncV7nLY8CFZxPl6HLOk=', 0),
+      keyId: Long('7677696887087955970')
+    }
+  },
+  operationTime: Timestamp({ t: 1796731405, i: 12 })
+}
+db.employees.find({email : "employee75000@example.com"}).explain("ExecutionStats")
+MongoServerError[BadValue]: Enumeration value 'ExecutionStats' for field 'explain.verbosity' is not a valid value.
+Atlas atlas-11jx0t-shard-0 [primary] IndexDemoDB
+Selection deleted
+
+
+
+
+
