@@ -543,5 +543,39 @@ db.employees.countDocuments()
 db.employees.countDocuments({department:'IT'})
 3
 
+db.employees.updateOne({employeeId:101},{$set:{salary:70000}})
+{
+  acknowledged: true,
+  insertedId: null,
+  matchedCount: 1,
+  modifiedCount: 1,
+  upsertedCount: 0
+}
+db.employees.updateMany({depaartment:'IT'},{$mul:{salary:1.10}})
+{
+  acknowledged: true,
+  insertedId: null,
+  matchedCount: 0,
+  modifiedCount: 0,
+  upsertedCount: 0
+}
+db.employees.updateMany({department:'IT'},{$mul:{salary:1.10}})
+{
+  acknowledged: true,
+  insertedId: null,
+  matchedCount: 3,
+  modifiedCount: 3,
+  upsertedCount: 0
+}
+db.employees.deleteOne({employeeId:105})
+{
+  acknowledged: true,
+  deletedCount: 1
+}
+db.employees.deleteMany({department:'HR'})
+{
+  acknowledged: true,
+  deletedCount: 2
+}
 
 
