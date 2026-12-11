@@ -1,0 +1,77 @@
+<h1>Product List</h1>
+
+<button (click) = "toggleProducts()">{{ showProducts ? 'Hide Products' : 'Show Products'}}</button>
+<button (click)="clearProducts()">Clear All</button>
+
+<hr>
+
+@if(showProducts){
+    <table border="1" cellpadding="10">
+
+        <thead>
+            <tr>
+                <th>Id</th>
+                <th>Product</th>
+                <th>Price</th>
+                <th>Stock</th>
+                <th>Category</th>
+                <th>Actions</th>
+            </tr>
+        </thead>
+
+        <tbody>
+             @for( pro of products; track pro.id ){
+                 <tr>
+                    <td>{{pro.id}}</td>
+                    <td>{{pro.name}}</td>
+                    <td>{{pro.price}}</td>
+                    <td>{{pro.stock}}</td>
+                    <td>
+                        @if(pro.stock > 5){
+                            In Stock
+                        }
+                        @else if(pro.stock >= 1){
+                            Low Stock
+                        }
+                        @else{
+                            Out of Stock
+                        }
+                    </td>
+                    <td>
+                        <button (click)="deleteProduct(pro.id)">Delete</button>
+                    </td>
+                 </tr>
+             }
+             @empty{
+                   <tr>
+                    <td colspan="7">No products available</td>
+                </tr>
+             }
+        </tbody>
+
+    </table>
+}
+    @else{
+        <p> Product List is hidden </p>
+    }
+
+    <hr>
+
+    <button (click)="changeProduct('Electronics')">Electronics</button>
+    <button (click)="changeProduct('Furniture')">Furniture</button>
+    <button (click)="changeProduct('Accessories')">Accessories</button>
+
+    @switch(selectedCategory){
+        @case('Electronics'){
+            <p>Electronics Products</p>
+        }
+        @case('Furniture'){
+            <p>Furniture Products</p>
+        }
+        @case('Accessories'){
+            <p>Accessories Products</p>
+        }
+        @default{
+            <p>No category selected</p>
+        }
+    }

@@ -1,0 +1,59 @@
+
+<h2>Employee Management System</h2>
+
+<!-- Toggle Employees -->
+<button (click)="toggleEmployees()">
+  {{ showEmployees ? 'Hide Employees' : 'Show Employees' }}
+</button>
+
+<!-- Employee List -->
+@if (showEmployees) {
+
+  <h3>Employee Details</h3>
+
+  <!-- Department Filter -->
+  <button (click)="changeDepartment('IT')">IT</button>
+  <button (click)="changeDepartment('HR')">HR</button>
+  <button (click)="changeDepartment('Finance')">Finance</button>
+  <button (click)="changeDepartment('Sales')">Sales</button>
+  <button (click)="changeDepartment('All')">All</button>
+
+  <table border="1" cellpadding="10">
+    <thead>
+      <tr>
+        <th>ID</th>
+        <th>Name</th>
+        <th>Department</th>
+        <th>Salary</th>
+        <th>Action</th>
+      </tr>
+    </thead>
+
+    <tbody>
+      @for (emp of employees; track emp.id) {
+
+        @if (selectedDepartment === 'All' || emp.department === selectedDepartment) {
+          <tr>
+            <td>{{ emp.id }}</td>
+            <td>{{ emp.name }}</td>
+            <td>{{ emp.department }}</td>
+            <td>{{ emp.salary }}</td>
+            <td>
+              <button (click)="deleteEmployee(emp.id)">
+                Delete
+              </button>
+            </td>
+          </tr>
+        }
+
+      }
+    </tbody>
+  </table>
+
+  <br>
+
+  <button (click)="clearEmployees()">
+    Clear All Employees
+  </button>
+
+}
