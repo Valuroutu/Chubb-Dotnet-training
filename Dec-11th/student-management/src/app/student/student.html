@@ -1,0 +1,27 @@
+<div>
+  
+<label>Mathematics:</label>
+<input type="number"
+       [(ngModel)]="Mathematics"
+       (ngModelChange)="onMarkChange()"
+       min="0" max="100">
+
+<br><br>
+
+<label>Science:</label>
+<input type="number"
+       [(ngModel)]="Science"
+       (ngModelChange)="onMarkChange()"
+       min="0" max="100">
+
+<br><br>
+
+<label>English:</label>
+<input type="number"
+       [(ngModel)]="English"
+       (ngModelChange)="onMarkChange()"
+       min="0" max="100">
+    <br><br>
+
+  <button (click)="Mathematics=0; Science=0; English=0; onMarkChange()">Reset</button>
+</div>

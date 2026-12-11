@@ -1,0 +1,20 @@
+<h1>Parent Component</h1>
+<h2>Student Marks Application</h2>
+
+<p>Name: {{ studentName }}</p>
+
+<p>Total Marks: {{ totalMarks }}</p>
+
+<p>Average: {{ average }}</p>
+
+<p>Result: {{ result }}</p>
+
+
+<h2>Child Component-Student Marks</h2>
+
+<app-student
+  (marksChanged)="receiveMarks($event)">
+</app-student>
+
+<hr>
+
