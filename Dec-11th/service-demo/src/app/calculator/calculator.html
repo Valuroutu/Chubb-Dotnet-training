@@ -1,0 +1,15 @@
+<h1>Calculator</h1>
+
+<p>Click a button to perform the calculation:</p>
+
+<input type="number" #num1 placeholder="Enter first number"><br><br>
+<input type="number" #num2 placeholder="Enter second number">
+
+<div>
+    <h3>Result: {{ result }}</h3>
+</div>
+
+<button (click)="add(num1.valueAsNumber, num2.valueAsNumber)">Add</button>
+<button (click)="subtract(num1.valueAsNumber, num2.valueAsNumber)">Subtract</button>
+<button (click)="multiply(num1.valueAsNumber, num2.valueAsNumber)">Multiply</button>
+<button (click)="divide(num1.valueAsNumber, num2.valueAsNumber)">Divide</button>
