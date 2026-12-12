@@ -1,0 +1,13 @@
+@if(filteredProducts.length > 0){
+    <p>Products found:</p>
+    <ul>
+    @for(product of filteredProducts;track product.name){
+        <li>{{product.name}} - {{product.price}}</li>
+    }
+    </ul>
+}
+@if(filteredProducts.length === 0){
+    <p>No products found.</p>
+}
+<button [routerLink]="['/products']">Back to Products</button>
+

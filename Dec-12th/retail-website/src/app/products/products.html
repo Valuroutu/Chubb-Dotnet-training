@@ -1,0 +1,19 @@
+
+<h1>Welcome to Our Retail Website</h1>
+
+<div class="product-container">
+
+  @for(product of products; track product.name) {
+    <div>
+      <div id="card">
+        <h2>{{product.name}}</h2>
+        <p>Price: {{product.price}}</p>
+
+        <img [src]="product.image" [alt]="product.name">
+
+        <button [routerLink]="['/products', product.name]">View Details</button>
+      </div>
+    </div>
+  }
+
+</div>

@@ -1,0 +1,70 @@
+
+
+/* Main application */
+:host {
+  display: block;
+  font-family: Arial, sans-serif;
+  background-color: #eaeded;
+  min-height: 100vh;
+}
+
+/* Website heading */
+h1 {
+  background-color: #232f3e;
+  color: white;
+  text-align: center;
+  padding: 25px;
+  margin: 0;
+  font-size: 28px;
+}
+
+/* Navigation links */
+a {
+  display: inline-block;
+  text-decoration: none;
+  color: white;
+  background-color: #37475a;
+  padding: 12px 20px;
+  margin: 5px;
+  border-radius: 4px;
+  font-size: 16px;
+}
+
+a:hover {
+  background-color: #ff9900;
+  color: #232f3e;
+}
+
+/* Search input */
+input {
+  padding: 12px;
+  width: 600px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 15px;
+  margin: 5px;
+  outline: none;
+}
+
+input:focus {
+  border: 2px solid #ff9900;
+}
+
+/* Search button */
+button {
+  padding: 12px 22px;
+  background-color: #ffd814;
+  border: 1px solid #fcd200;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 15px;
+}
+
+button:hover {
+  background-color: #f7ca00;
+}
+
+/* Router content */
+router-outlet {
+  display: block;
+}
