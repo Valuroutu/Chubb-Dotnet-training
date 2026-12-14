@@ -1,0 +1,111 @@
+
+/* Main container */
+div {
+    max-width: 800px;
+    margin: 30px auto;
+    padding: 25px;
+    background: #ffffff;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+    font-family: 'Segoe UI', sans-serif;
+}
+
+/* Heading */
+h1 {
+    text-align: center;
+    color: #1e3a8a;
+    font-size: 32px;
+    font-weight: 700;
+    margin: 25px 0;
+}
+
+/* Table */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    border: none;
+    margin-bottom: 20px;
+}
+
+thead {
+    background: linear-gradient(135deg, #1e3a8a, #2563eb);
+    color: white;
+}
+
+th {
+    padding: 16px;
+    font-size: 16px;
+}
+
+td {
+    padding: 14px;
+    text-align: center;
+    color: #334155;
+    font-size: 15px;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+/* Alternate rows */
+tbody tr:nth-child(even) {
+    background: #f1f5f9;
+}
+
+tbody tr:hover {
+    background: #dbeafe;
+    transition: 0.3s ease;
+}
+
+/* Buttons */
+button {
+    padding: 10px 20px;
+    margin: 5px;
+    border: none;
+    border-radius: 7px;
+    background: #2563eb;
+    color: white;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+/* Delete button */
+td button {
+    background: #dc2626;
+}
+
+td button:hover {
+    background: #b91c1c;
+}
+
+/* General button hover */
+button:not(:disabled):hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 10px rgba(37, 99, 235, 0.2);
+}
+
+/* Disabled buttons */
+button:disabled {
+    background: #cbd5e1;
+    color: #64748b;
+    cursor: not-allowed;
+    opacity: 0.7;
+}
+
+/* Responsive design */
+@media (max-width: 600px) {
+    div {
+        margin: 15px;
+        padding: 12px;
+        overflow-x: auto;
+    }
+
+    h1 {
+        font-size: 25px;
+    }
+
+    th, td {
+        padding: 10px;
+        font-size: 13px;
+    }
+}

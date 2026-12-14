@@ -1,0 +1,33 @@
+<h1>Products list</h1>
+<div>
+    <table border="1">
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>Name</th>
+                <th>Stock</th>
+                <th>Status</th>
+            </tr>
+        </thead>
+        <tbody>
+            @for(prod of products; track prod.id){
+            <tr>
+                <td>{{prod.id}}</td>
+                <td>{{prod.name}}</td>
+                <td>{{prod.stock}}</td>
+                <td [ngClass]="{'in-stock': prod.stock > 5, 'low-stock': prod.stock > 0 && prod.stock <= 5, 'out-of-stock': prod.stock == 0}">
+                    @if(prod.stock > 5){
+                        In Stock
+                    }
+                    @else if(prod.stock > 0){
+                        Low Stock
+                    }
+                    @else{
+                        Out of Stock
+                    }
+                </td>
+            </tr>
+        }
+        </tbody>
+    </table>
+</div>
