@@ -1,0 +1,12 @@
+<div>
+    <h1>Shopping Cart</h1>
+    <p>Cart value: {{ cart | async }}</p>
+    <p>Notifications: {{ notifications | async }}</p>
+    <button (click)="subscribeUser1()">Subscribe User 1</button>
+    <button (click)="unsubscribeUser1()">Unsubscribe User 1</button>
+    <button (click)="subscribeUser2()">Subscribe User 2</button>
+    <button (click)="unsubscribeUser2()">Unsubscribe User 2</button>
+    <button (click)="addToCart()">Add to Cart</button>
+    <button (click)="removeFromCart()">Remove from Cart</button>
+    <button (click)="clearCart()">Clear Cart</button>
+</div>

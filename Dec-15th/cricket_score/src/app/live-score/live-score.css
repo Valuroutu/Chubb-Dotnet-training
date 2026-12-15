@@ -1,0 +1,104 @@
+:host {
+  display: block;
+  min-height: 100vh;
+  padding: 40px 20px;
+  background: #f1f5f9;
+  font-family: Arial, sans-serif;
+  box-sizing: border-box;
+}
+
+h1 {
+  text-align: center;
+  color: #1e293b;
+  font-size: 32px;
+  margin-bottom: 30px;
+}
+
+p {
+  max-width: 500px;
+  margin: 0 auto 30px;
+  padding: 35px 20px;
+  text-align: center;
+  background: #14532d;
+  color: white;
+  border-radius: 16px;
+  font-size: 24px;
+  font-weight: bold;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
+}
+
+/* Common button styling */
+button {
+  display: inline-block;
+  margin: 8px;
+  padding: 13px 22px;
+  border: none;
+  border-radius: 8px;
+  background: #2563eb;
+  color: white;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+button:hover {
+  background: #1d4ed8;
+  transform: translateY(-2px);
+}
+
+button:active {
+  transform: scale(0.97);
+}
+
+/* Reset button */
+button:nth-of-type(4) {
+  background: #dc2626;
+}
+
+button:nth-of-type(4):hover {
+  background: #b91c1c;
+}
+
+/* Subscription buttons */
+button:nth-of-type(5),
+button:nth-of-type(6) {
+  background: #059669;
+}
+
+button:nth-of-type(5):hover,
+button:nth-of-type(6):hover {
+  background: #047857;
+}
+
+/* Unsubscribe buttons */
+button:nth-of-type(7),
+button:nth-of-type(8) {
+  background: #64748b;
+}
+
+button:nth-of-type(7):hover,
+button:nth-of-type(8):hover {
+  background: #475569;
+}
+
+/* Responsive layout */
+@media (max-width: 600px) {
+  :host {
+    padding: 25px 12px;
+  }
+
+  h1 {
+    font-size: 26px;
+  }
+
+  p {
+    font-size: 20px;
+  }
+
+  button {
+    display: block;
+    width: 100%;
+    margin: 10px 0;
+  }
+}

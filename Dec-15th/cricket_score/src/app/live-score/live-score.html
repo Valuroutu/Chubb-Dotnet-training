@@ -1,0 +1,10 @@
+<h1>Live Score</h1>
+<p>Current Score: {{ liveScore | async }}</p>
+<button (click)="addOneRun()">Add 1 Run</button>
+<button (click)="addFourRuns()">Add 4 Runs</button>
+<button (click)="addSixRuns()">Add 6 Runs</button>
+<button (click)="resetScore()">Reset </button>
+<button (click)="subscribeUser1()">Subscribe User 1</button>
+<button (click)="subscribeUser2()">Subscribe User 2</button>
+<button (click)="unsubscribeUser1()">Unsubscribe User 1</button>
+<button (click)="unsubscribeUser2()">Unsubscribe User 2</button>
