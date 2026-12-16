@@ -89,12 +89,12 @@ export class Users {
       next: data => {
         console.log(data);
         this.message.set('User found: ' + data.name);
-      },
+      }/* ,
 
       error: err => {
         console.log(err);
         this.message.set('User could not be retrieved');
-      }
+      } */
 
     });
 
