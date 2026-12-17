@@ -1,0 +1,68 @@
+.about-container {
+    min-height: 70vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px;
+    background-color: #f4f7fb;
+}
+
+.about-card {
+    width: 100%;
+    max-width: 750px;
+    padding: 35px;
+    background-color: #ffffff;
+    border: 1px solid #e1e8f0;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+}
+
+h1 {
+    text-align: center;
+    color: #345b80;
+    font-size: 30px;
+    margin-bottom: 25px;
+}
+
+.intro {
+    text-align: center;
+    font-size: 19px;
+    font-weight: 600;
+    color: #527da3;
+}
+
+p {
+    color: #5f6b78;
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+.features {
+    margin-top: 25px;
+    padding: 20px;
+    background-color: #f0f5fa;
+    border-radius: 8px;
+}
+
+.features h2 {
+    color: #345b80;
+    font-size: 21px;
+    margin-bottom: 15px;
+}
+
+.features ul {
+    padding-left: 25px;
+}
+
+.features li {
+    color: #536273;
+    font-size: 16px;
+    margin-bottom: 12px;
+}
+
+.footer-text {
+    text-align: center;
+    margin-top: 25px;
+    color: #6686a3;
+    font-style: italic;
+}

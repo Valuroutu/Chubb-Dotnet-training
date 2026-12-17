@@ -1,0 +1,13 @@
+<div>
+    <h1>Policy Details {{policyId}}</h1>
+<h1>{{getPolicyById(policyId)?.policyName}}</h1>
+<p>Policy Type: {{getPolicyById(policyId)?.policyType}}</p>
+<p>Customer Name: {{getPolicyById(policyId)?.customerName}}</p>
+<p>Coverage Amount: {{getPolicyById(policyId)?.coverageAmount}}</p>
+<p>Premium Amount: {{getPolicyById(policyId)?.premiumAmount}}</p>
+<p>Start Date: {{getPolicyById(policyId)?.startDate}}</p>
+<p>End Date: {{getPolicyById(policyId)?.endDate}}</p>
+<p>Policy Status: {{getPolicyById(policyId)?.policyStatus}}</p> 
+<button routerLink="/policies">Back to Policies</button>
+</div>
+

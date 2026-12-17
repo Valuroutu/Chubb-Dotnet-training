@@ -1,0 +1,87 @@
+h1 {
+    text-align: center;
+    font-size: 30px;
+    color: #345b80;
+    margin: 30px 0;
+    font-weight: 600;
+}
+
+/* Table container */
+table {
+    width: 95%;
+    margin: 0 auto;
+    border-collapse: collapse;
+    background-color: #ffffff;
+    border: 1px solid #dce6ef;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+/* Table header */
+thead {
+    background-color: #e6f0fa;
+}
+
+th {
+    color: #345b80;
+    font-size: 14px;
+    font-weight: 600;
+    padding: 15px 12px;
+    text-align: left;
+    white-space: nowrap;
+}
+
+/* Table data */
+td {
+    padding: 13px 12px;
+    font-size: 14px;
+    color: #536273;
+    border-bottom: 1px solid #e8edf2;
+    white-space: nowrap;
+}
+
+/* Alternate row colors */
+tbody tr:nth-child(even) {
+    background-color: #f7faff;
+}
+
+/* Hover effect */
+tbody tr:hover {
+    background-color: #eaf3fc;
+    transition: 0.2s;
+}
+
+/* Buttons */
+button {
+    padding: 7px 12px;
+    margin: 3px;
+    border: none;
+    border-radius: 5px;
+    font-size: 13px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+/* Edit button */
+button:nth-child(1) {
+    background-color: #e2efff;
+    color: #27619b;
+}
+
+/* Delete button */
+button:nth-child(2) {
+    background-color: #fde8e8;
+    color: #c03939;
+}
+
+/* View button */
+button:nth-child(3) {
+    background-color: #e3f4ec;
+    color: #278052;
+}
+
+button:hover {
+    opacity: 0.8;
+    transform: translateY(-2px);
+}
