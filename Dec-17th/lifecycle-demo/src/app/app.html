@@ -21,7 +21,7 @@
 
 } -->
 
-<h1>Custom Directive Demonstration</h1>
+<!-- <h1>Custom Directive Demonstration</h1>
 
 <p appHighlight>
     Highlight this paragraph
@@ -41,4 +41,87 @@
 
 <p>
     Normal paragraph without directive
-</p>
+</p> -->
+
+<!-- <h2>Angular Pipes Demonstration</h2>
+
+<p>Original Name: {{ name }}</p>
+
+<p>Uppercase: {{ name | uppercase }}</p>
+
+<p>Lowercase: {{ name | lowercase }}</p>
+
+<p>Titlecase: {{ name | titlecase }}</p>
+
+<p>Salary: {{ salary | currency:'INR' }}</p>
+
+<p>Joining Date: {{ joiningDate | date:'dd-MMM-yyyy' }}</p>
+
+<p>Performance: {{ performance | percent }}</p>
+
+<p>Rating: {{ rating | number:'1.2-2' }}</p>
+
+<p>Short Name: {{ name | slice:0:5 }}</p>
+
+<pre>{{ employee | json }}</pre> -->
+
+<!-- <h2>Mask Pipe Demonstration</h2>
+<p>Policy Number: {{ policyNumber | mask }}</p>
+<p>Account Number: {{ accountNumber | mask :4 }}</p>
+<p>Mobile Number: {{ mobileNumber | mask:3 }}</p> -->
+
+<!-- <h1>Grade Pipe Demonstration</h1>
+<p>Grade({{ grade }}): {{ grade | grade }}</p>
+<p>Invalid Grade(-5): {{ -5 | grade }}</p>
+<p>Excellent Grade(95): {{ 95 | grade }}</p>
+<p>Very Good Grade(80): {{ 80 | grade }}</p>
+<p>Good Grade(65): {{ 65 | grade }}</p>
+<p>Average Grade(50): {{ 50 | grade }}</p>
+<p>Poor Grade(30): {{ 30 | grade }}</p>
+<p>Invalid Grade(105): {{ 105 | grade }}</p>
+
+
+
+<h1>File Size Pipe Demonstration</h1>
+<p>File Size(1023): {{ 1023 | fileSize }}</p>
+<p>File Size(2048): {{ 2048 | fileSize }}</p>
+<p>File Size(1048576): {{ 1048576 | fileSize }}</p>
+<p>File Size(1073741824): {{ 1073741824 | fileSize }}</p>
+<p>File Size(1099511627776): {{ 1099511627776 | fileSize }}</p>
+<p>File Size(1125899906842624): {{ 1125899906842624 | fileSize }}</p>
+
+
+
+<h1>Discount Pipe Demonstration</h1>
+<p>Original Price(1000) with Discount(10%): {{ 1000 | discount:10 | currency:'INR' }}</p>
+<p>Original Price(500) with Discount(20%): {{ 500 | discount:20 | currency:'INR' }}</p>
+<p>Original Price(2000) with Discount(15%): {{ 2000 | discount:15| currency:'INR' }}</p> -->
+
+
+
+<h1>Content Projection Demo</h1>
+
+<div class="card-container">
+
+    <app-card>
+
+        <h2>Employee Details</h2>
+
+        <p>Name: Rahul Sharma</p>
+        <p>Department: IT</p>
+        <p>Salary: 50000</p>
+
+    </app-card>
+
+    <app-card>
+
+        <h2>Insurance Policy</h2>
+
+        <p>Policy ID: 1001</p>
+        <p>Policy Type: Health Insurance</p>
+
+        <button>View Policy</button>
+
+    </app-card>
+
+</div>
