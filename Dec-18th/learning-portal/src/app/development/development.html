@@ -1,0 +1,22 @@
+<h1>Development Courses </h1>
+<div>
+    <table border="1">
+        <tr>
+            <th>Course ID</th>
+            <th>Course Name</th>
+            <th>Course Category</th>
+            <th>Duration</th>
+            <th>Fee</th>
+        </tr>
+
+            @for(course of developmentCourses;track course.id){
+        <tr>
+            <td>{{course.id}}</td>
+            <td>{{course.courseName}}</td>
+            <td>{{course.category}}</td>
+            <td>{{course.duration}}</td>
+            <td>{{course.fee}}</td>
+        </tr>
+    }
+    </table>
+</div>

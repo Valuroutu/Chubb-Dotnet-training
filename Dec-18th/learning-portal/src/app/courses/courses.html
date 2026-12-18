@@ -1,0 +1,40 @@
+<!-- <h1>Courses</h1>
+<div>
+    <a routerLink="all">All Courses</a>&nbsp;
+    <a routerLink="development">Development</a>&nbsp;
+    <a routerLink="cloud">Cloud</a>&nbsp;
+    <a routerLink="database">Database</a>
+</div>
+<router-outlet></router-outlet> -->
+
+<h1>Courses</h1>
+
+<div>
+  <a routerLink="/courses" [queryParams]="{category: 'all'}">All Courses</a>&nbsp;
+  <a routerLink="/courses" [queryParams]="{category: 'Development'}">Development</a>&nbsp;
+  <a routerLink="/courses" [queryParams]="{category: 'Cloud'}">Cloud</a>&nbsp;
+  <a routerLink="/courses" [queryParams]="{category: 'Database'}">Database</a>
+</div>
+
+<table border="1">
+  <tr>
+    <th>ID</th>
+    <th>Course Name</th>
+    <th>Category</th>
+    <th>Duration</th>
+    <th>Fee</th>
+    <th>Actions</th>
+  </tr>
+
+  @for(course of courses; track course.id) {
+    <tr>
+      <td>{{course.id}}</td>
+      <td>{{course.courseName}}</td>
+      <td>{{course.category}}</td>
+      <td>{{course.duration}}</td>
+      <td>{{course.fee}}</td>
+      <td><button [routerLink]="['/course-details',course.id]">View</button>
+    <button (click)="deleteCourse(course.id)">Delete</button></td>
+    </tr>
+  }
+</table>

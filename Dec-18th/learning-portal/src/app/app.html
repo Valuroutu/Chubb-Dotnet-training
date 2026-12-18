@@ -1,0 +1,16 @@
+<h1>Learning Portal</h1>
+<nav>
+  <a routerLink="/home">Home</a>&nbsp;
+  <a routerLink="/courses">Courses</a>&nbsp;
+  <a routerLink="/dashboard">Dashboard</a>&nbsp;
+  @if(isLoggedIn)
+  {
+    <button (click)="auth.logout()">Logout</button>&nbsp;
+  }
+  @else
+  {
+    <a routerLink="/login">Login</a>&nbsp;
+  }
+</nav>
+
+<router-outlet></router-outlet>
