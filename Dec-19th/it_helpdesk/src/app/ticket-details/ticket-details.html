@@ -1,0 +1,13 @@
+<h2>Ticket Details</h2>
+
+@if (ticket(); as selectedTicket) {
+  <p>ID: {{ selectedTicket.id }}</p>
+  <p>Issue: {{ selectedTicket.issue }}</p>
+  <p>Department: {{ selectedTicket.department }}</p>
+  <p>Priority: {{ selectedTicket.priority }}</p>
+  <p>Status: {{ selectedTicket.status }}</p>
+} @else {
+  <p>Ticket not found.</p>
+}
+
+<a routerLink="/dashboard/ticket">Back to Tickets</a>

@@ -1,0 +1,41 @@
+<h1>Support Tickets</h1>
+<label for="priority">Filter by Priority:</label>
+
+<select id="priority" #priority (change)="selectedPriority.set(priority.value)">
+  <option value="All">All</option>
+  <option value="High">High</option>
+  <option value="Medium">Medium</option>
+  <option value="Low">Low</option>
+</select>
+<br><br>
+
+<table border="2">
+    <thead>
+        <tr>
+            <th>ID</th>
+            <th>Issue</th>
+            <th>Department</th>
+            <th>Priority</th>
+            <th>Status</th>
+            <th>Actions</th>
+        </tr>
+    </thead>
+    <tbody>
+    @for(ticket of filteredTickets();track ticket.id){
+        <tr>
+            <td>{{ticket.id}}</td>
+            <td>{{ticket.issue}}</td>
+            <td>{{ticket.department}}</td>
+            <td>{{ticket.priority}}</td>
+            <td>{{ticket.status}}</td>
+            <td>
+                <button [routerLink]="['/dashboard/ticket', ticket.id]">View</button>
+                <button (click)="deleteTicket(ticket.id)">Delete</button>
+            </td>
+        </tr>
+    }
+    @empty {
+        <tr><td colspan="6">No tickets match this priority.</td></tr>
+    }
+    </tbody>
+</table>

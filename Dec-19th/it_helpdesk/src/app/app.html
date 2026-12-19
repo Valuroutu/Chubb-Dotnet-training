@@ -1,0 +1,33 @@
+<div>
+  <h1>IT Helpdesk Portal</h1>
+
+  <p>Welcome to the IT Helpdesk Portal. Please select an option from the menu to get started.</p>
+  <a routerLink="/home">Home</a>
+      &nbsp;
+
+  <a routerLink="/dashboard">Dashboard</a>
+    &nbsp;
+
+
+    @if (auth.isLoggedIn() && auth.role() === 'admin') {
+
+      <a routerLink="/admin">Administration</a>
+          &nbsp;
+
+      }
+
+    @if (auth.isLoggedIn()) {
+
+      <button (click)="auth.logout()">Logout</button>
+
+      <p>Current Role: {{ auth.role() }}</p>
+
+    } @else {
+
+      <a routerLink="/login">Login</a>
+
+      }
+
+    <hr>
+
+<router-outlet></router-outlet>

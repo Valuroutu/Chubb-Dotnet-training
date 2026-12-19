@@ -1,0 +1,8 @@
+<h1>Dashboard</h1>
+<nav>
+    <a routerLink="/dashboard/ticket">Tickets</a>
+    @if (auth.isLoggedIn() && auth.role() === 'admin') {
+      <a routerLink="/dashboard/Summary">Summary</a>
+    }
+</nav>
+<router-outlet></router-outlet>
