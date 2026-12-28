@@ -1,0 +1,259 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\santo_n8wqa59\\source\\repos\\WebApplication2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F6CC55CC-4C48-05CF-9997-EAA913F81323}|WebApplication2\\WebApplication2.csproj|c:\\users\\santo_n8wqa59\\source\\repos\\webapplication2\\webapplication2\\webapplication2.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{F6CC55CC-4C48-05CF-9997-EAA913F81323}|WebApplication2\\WebApplication2.csproj|solutionrelative:webapplication2\\webapplication2.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F6CC55CC-4C48-05CF-9997-EAA913F81323}|WebApplication2\\WebApplication2.csproj|c:\\users\\santo_n8wqa59\\source\\repos\\webapplication2\\webapplication2\\views\\employee\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F6CC55CC-4C48-05CF-9997-EAA913F81323}|WebApplication2\\WebApplication2.csproj|solutionrelative:webapplication2\\views\\employee\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F6CC55CC-4C48-05CF-9997-EAA913F81323}|WebApplication2\\WebApplication2.csproj|c:\\users\\santo_n8wqa59\\source\\repos\\webapplication2\\webapplication2\\views\\employee\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F6CC55CC-4C48-05CF-9997-EAA913F81323}|WebApplication2\\WebApplication2.csproj|solutionrelative:webapplication2\\views\\employee\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F6CC55CC-4C48-05CF-9997-EAA913F81323}|WebApplication2\\WebApplication2.csproj|c:\\users\\santo_n8wqa59\\source\\repos\\webapplication2\\webapplication2\\controllers\\employeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F6CC55CC-4C48-05CF-9997-EAA913F81323}|WebApplication2\\WebApplication2.csproj|solutionrelative:webapplication2\\controllers\\employeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F6CC55CC-4C48-05CF-9997-EAA913F81323}|WebApplication2\\WebApplication2.csproj|c:\\users\\santo_n8wqa59\\source\\repos\\webapplication2\\webapplication2\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F6CC55CC-4C48-05CF-9997-EAA913F81323}|WebApplication2\\WebApplication2.csproj|solutionrelative:webapplication2\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F6CC55CC-4C48-05CF-9997-EAA913F81323}|WebApplication2\\WebApplication2.csproj|c:\\users\\santo_n8wqa59\\source\\repos\\webapplication2\\webapplication2\\views\\vehicle\\expensivevehicles.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F6CC55CC-4C48-05CF-9997-EAA913F81323}|WebApplication2\\WebApplication2.csproj|solutionrelative:webapplication2\\views\\vehicle\\expensivevehicles.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F6CC55CC-4C48-05CF-9997-EAA913F81323}|WebApplication2\\WebApplication2.csproj|c:\\users\\santo_n8wqa59\\source\\repos\\webapplication2\\webapplication2\\views\\vehicle\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F6CC55CC-4C48-05CF-9997-EAA913F81323}|WebApplication2\\WebApplication2.csproj|solutionrelative:webapplication2\\views\\vehicle\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F6CC55CC-4C48-05CF-9997-EAA913F81323}|WebApplication2\\WebApplication2.csproj|c:\\users\\santo_n8wqa59\\source\\repos\\webapplication2\\webapplication2\\controllers\\vehiclecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F6CC55CC-4C48-05CF-9997-EAA913F81323}|WebApplication2\\WebApplication2.csproj|solutionrelative:webapplication2\\controllers\\vehiclecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F6CC55CC-4C48-05CF-9997-EAA913F81323}|WebApplication2\\WebApplication2.csproj|c:\\users\\santo_n8wqa59\\source\\repos\\webapplication2\\webapplication2\\vehicle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F6CC55CC-4C48-05CF-9997-EAA913F81323}|WebApplication2\\WebApplication2.csproj|solutionrelative:webapplication2\\vehicle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F6CC55CC-4C48-05CF-9997-EAA913F81323}|WebApplication2\\WebApplication2.csproj|c:\\users\\santo_n8wqa59\\source\\repos\\webapplication2\\webapplication2\\views\\reservation\\confirmation.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F6CC55CC-4C48-05CF-9997-EAA913F81323}|WebApplication2\\WebApplication2.csproj|solutionrelative:webapplication2\\views\\reservation\\confirmation.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F6CC55CC-4C48-05CF-9997-EAA913F81323}|WebApplication2\\WebApplication2.csproj|c:\\users\\santo_n8wqa59\\source\\repos\\webapplication2\\webapplication2\\controllers\\reservationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F6CC55CC-4C48-05CF-9997-EAA913F81323}|WebApplication2\\WebApplication2.csproj|solutionrelative:webapplication2\\controllers\\reservationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F6CC55CC-4C48-05CF-9997-EAA913F81323}|WebApplication2\\WebApplication2.csproj|c:\\users\\santo_n8wqa59\\source\\repos\\webapplication2\\webapplication2\\views\\movie\\recommendations.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F6CC55CC-4C48-05CF-9997-EAA913F81323}|WebApplication2\\WebApplication2.csproj|solutionrelative:webapplication2\\views\\movie\\recommendations.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F6CC55CC-4C48-05CF-9997-EAA913F81323}|WebApplication2\\WebApplication2.csproj|c:\\users\\santo_n8wqa59\\source\\repos\\webapplication2\\webapplication2\\views\\movie\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F6CC55CC-4C48-05CF-9997-EAA913F81323}|WebApplication2\\WebApplication2.csproj|solutionrelative:webapplication2\\views\\movie\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F6CC55CC-4C48-05CF-9997-EAA913F81323}|WebApplication2\\WebApplication2.csproj|c:\\users\\santo_n8wqa59\\source\\repos\\webapplication2\\webapplication2\\controllers\\moviecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F6CC55CC-4C48-05CF-9997-EAA913F81323}|WebApplication2\\WebApplication2.csproj|solutionrelative:webapplication2\\controllers\\moviecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\santo_n8wqa59\\source\\repos\\WebApplication2\\WebApplication2\\Views\\Employee\\Details.cshtml",
+              "RelativeDocumentMoniker": "WebApplication2\\Views\\Employee\\Details.cshtml",
+              "ToolTip": "C:\\Users\\santo_n8wqa59\\source\\repos\\WebApplication2\\WebApplication2\\Views\\Employee\\Details.cshtml",
+              "RelativeToolTip": "WebApplication2\\Views\\Employee\\Details.cshtml",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAiwC0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-28T05:42:24.74Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Register.cshtml",
+              "DocumentMoniker": "C:\\Users\\santo_n8wqa59\\source\\repos\\WebApplication2\\WebApplication2\\Views\\Employee\\Register.cshtml",
+              "RelativeDocumentMoniker": "WebApplication2\\Views\\Employee\\Register.cshtml",
+              "ToolTip": "C:\\Users\\santo_n8wqa59\\source\\repos\\WebApplication2\\WebApplication2\\Views\\Employee\\Register.cshtml",
+              "RelativeToolTip": "WebApplication2\\Views\\Employee\\Register.cshtml",
+              "ViewState": "AgIAABIAAAAAAAAAAAAiwD0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-28T05:38:40.063Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "WebApplication2",
+              "DocumentMoniker": "C:\\Users\\santo_n8wqa59\\source\\repos\\WebApplication2\\WebApplication2\\WebApplication2.csproj",
+              "RelativeDocumentMoniker": "WebApplication2\\WebApplication2.csproj",
+              "ToolTip": "C:\\Users\\santo_n8wqa59\\source\\repos\\WebApplication2\\WebApplication2\\WebApplication2.csproj",
+              "RelativeToolTip": "WebApplication2\\WebApplication2.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-12-28T05:37:18.089Z",
+              "EditorCaption": "",
+              "OwnerCaption": "WebApplication2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "EmployeeController.cs",
+              "DocumentMoniker": "C:\\Users\\santo_n8wqa59\\source\\repos\\WebApplication2\\WebApplication2\\Controllers\\EmployeeController.cs",
+              "RelativeDocumentMoniker": "WebApplication2\\Controllers\\EmployeeController.cs",
+              "ToolTip": "C:\\Users\\santo_n8wqa59\\source\\repos\\WebApplication2\\WebApplication2\\Controllers\\EmployeeController.cs",
+              "RelativeToolTip": "WebApplication2\\Controllers\\EmployeeController.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAsAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-28T05:38:03.352Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Employee.cs",
+              "DocumentMoniker": "C:\\Users\\santo_n8wqa59\\source\\repos\\WebApplication2\\WebApplication2\\Employee.cs",
+              "RelativeDocumentMoniker": "WebApplication2\\Employee.cs",
+              "ToolTip": "C:\\Users\\santo_n8wqa59\\source\\repos\\WebApplication2\\WebApplication2\\Employee.cs",
+              "RelativeToolTip": "WebApplication2\\Employee.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAiwBwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-28T05:37:30.155Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ExpensiveVehicles.cshtml",
+              "DocumentMoniker": "C:\\Users\\santo_n8wqa59\\source\\repos\\WebApplication2\\WebApplication2\\Views\\Vehicle\\ExpensiveVehicles.cshtml",
+              "RelativeDocumentMoniker": "WebApplication2\\Views\\Vehicle\\ExpensiveVehicles.cshtml",
+              "ToolTip": "C:\\Users\\santo_n8wqa59\\source\\repos\\WebApplication2\\WebApplication2\\Views\\Vehicle\\ExpensiveVehicles.cshtml",
+              "RelativeToolTip": "WebApplication2\\Views\\Vehicle\\ExpensiveVehicles.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-28T05:33:48.127Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\santo_n8wqa59\\source\\repos\\WebApplication2\\WebApplication2\\Views\\Vehicle\\Index.cshtml",
+              "RelativeDocumentMoniker": "WebApplication2\\Views\\Vehicle\\Index.cshtml",
+              "ToolTip": "C:\\Users\\santo_n8wqa59\\source\\repos\\WebApplication2\\WebApplication2\\Views\\Vehicle\\Index.cshtml",
+              "RelativeToolTip": "WebApplication2\\Views\\Vehicle\\Index.cshtml",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAACYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-28T05:32:30.686Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "VehicleController.cs",
+              "DocumentMoniker": "C:\\Users\\santo_n8wqa59\\source\\repos\\WebApplication2\\WebApplication2\\Controllers\\VehicleController.cs",
+              "RelativeDocumentMoniker": "WebApplication2\\Controllers\\VehicleController.cs",
+              "ToolTip": "C:\\Users\\santo_n8wqa59\\source\\repos\\WebApplication2\\WebApplication2\\Controllers\\VehicleController.cs",
+              "RelativeToolTip": "WebApplication2\\Controllers\\VehicleController.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAmwBsAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-28T05:31:27.51Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Vehicle.cs",
+              "DocumentMoniker": "C:\\Users\\santo_n8wqa59\\source\\repos\\WebApplication2\\WebApplication2\\Vehicle.cs",
+              "RelativeDocumentMoniker": "WebApplication2\\Vehicle.cs",
+              "ToolTip": "C:\\Users\\santo_n8wqa59\\source\\repos\\WebApplication2\\WebApplication2\\Vehicle.cs",
+              "RelativeToolTip": "WebApplication2\\Vehicle.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-28T05:29:14.165Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Confirmation.cshtml",
+              "DocumentMoniker": "C:\\Users\\santo_n8wqa59\\source\\repos\\WebApplication2\\WebApplication2\\Views\\Reservation\\Confirmation.cshtml",
+              "RelativeDocumentMoniker": "WebApplication2\\Views\\Reservation\\Confirmation.cshtml",
+              "ToolTip": "C:\\Users\\santo_n8wqa59\\source\\repos\\WebApplication2\\WebApplication2\\Views\\Reservation\\Confirmation.cshtml",
+              "RelativeToolTip": "WebApplication2\\Views\\Reservation\\Confirmation.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-28T05:24:19.603Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ReservationController.cs",
+              "DocumentMoniker": "C:\\Users\\santo_n8wqa59\\source\\repos\\WebApplication2\\WebApplication2\\Controllers\\ReservationController.cs",
+              "RelativeDocumentMoniker": "WebApplication2\\Controllers\\ReservationController.cs",
+              "ToolTip": "C:\\Users\\santo_n8wqa59\\source\\repos\\WebApplication2\\WebApplication2\\Controllers\\ReservationController.cs",
+              "RelativeToolTip": "WebApplication2\\Controllers\\ReservationController.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAQwBQAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-28T05:23:14.723Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Recommendations.cshtml",
+              "DocumentMoniker": "C:\\Users\\santo_n8wqa59\\source\\repos\\WebApplication2\\WebApplication2\\Views\\Movie\\Recommendations.cshtml",
+              "RelativeDocumentMoniker": "WebApplication2\\Views\\Movie\\Recommendations.cshtml",
+              "ToolTip": "C:\\Users\\santo_n8wqa59\\source\\repos\\WebApplication2\\WebApplication2\\Views\\Movie\\Recommendations.cshtml",
+              "RelativeToolTip": "WebApplication2\\Views\\Movie\\Recommendations.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-28T04:51:03.833Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\santo_n8wqa59\\source\\repos\\WebApplication2\\WebApplication2\\Views\\Movie\\Index.cshtml",
+              "RelativeDocumentMoniker": "WebApplication2\\Views\\Movie\\Index.cshtml",
+              "ToolTip": "C:\\Users\\santo_n8wqa59\\source\\repos\\WebApplication2\\WebApplication2\\Views\\Movie\\Index.cshtml",
+              "RelativeToolTip": "WebApplication2\\Views\\Movie\\Index.cshtml",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAiwBwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-28T04:48:15.636Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "MovieController.cs",
+              "DocumentMoniker": "C:\\Users\\santo_n8wqa59\\source\\repos\\WebApplication2\\WebApplication2\\Controllers\\MovieController.cs",
+              "RelativeDocumentMoniker": "WebApplication2\\Controllers\\MovieController.cs",
+              "ToolTip": "C:\\Users\\santo_n8wqa59\\source\\repos\\WebApplication2\\WebApplication2\\Controllers\\MovieController.cs",
+              "RelativeToolTip": "WebApplication2\\Controllers\\MovieController.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAQwBIAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-28T04:44:55.782Z",
+              "OwnerCaption": "%2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
