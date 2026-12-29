@@ -1,0 +1,55 @@
+<div class="page">
+
+  <header class="header">
+    <div>
+      <h1>Product Catalog</h1>
+      <p>Explore our collection of products</p>
+    </div>
+
+    <div class="product-count">
+      {{ products.length }} Products
+    </div>
+  </header>
+
+  @if (loading) {
+    <div class="message">Loading products...</div>
+  }
+
+  @if (error) {
+    <div class="error">{{ error }}</div>
+  }
+
+  @if (!loading && !error) {
+    <div class="product-grid">
+
+      @for (product of products; track product.id) {
+        <div class="product-card">
+
+          <div class="image-container">
+            <img [src]="product.thumbnail" [alt]="product.title">
+          </div>
+
+          <div class="product-info">
+            <span class="category">{{ product.category }}</span>
+
+            <h3>{{ product.title }}</h3>
+
+            <p class="description">
+              {{ product.description }}
+            </p>
+
+            <div class="product-footer">
+              <span class="price">${{ product.price }}</span>
+              <span class="stock">Stock: {{ product.stock }}</span>
+            </div>
+          </div>
+
+        </div>
+      } @empty {
+        <p>No products available.</p>
+      }
+
+    </div>
+  }
+
+</div>
